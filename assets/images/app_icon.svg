@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667EEA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764BA2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#667EEA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764BA2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with rounded corners -->
+  <rect width="512" height="512" rx="115" ry="115" fill="url(#bgGradient)"/>
+  
+  <!-- Main shield shape -->
+  <path d="M256 51 L102 128 L102 358 Q102 410 256 461 Q410 410 410 358 L410 128 Z" fill="white"/>
+  
+  <!-- Inner shield -->
+  <path d="M256 102 L154 154 L154 333 Q154 374 256 410 Q358 374 358 333 L358 154 Z" fill="url(#shieldGradient)"/>
+  
+  <!-- Z letter -->
+  <path d="M194 179 L318 179 L318 215 L230 297 L318 297 L318 333 L194 333 L194 297 L282 215 L194 215 Z" fill="white"/>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "973440371289",
+    "project_id": "zyguard-fd26b",
+    "storage_bucket": "zyguard-fd26b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973440371289:android:7f3d28f343849536f23f48",
+        "android_client_info": {
+          "package_name": "com.zyguard.secura"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "973440371289-jrbcp93mr7ruuc7l83ghp4hhdirdg3jq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.zyguard.secura",
+            "certificate_hash": "0cc5f87733aea62188ee5702c8450708993b086b"
+          }
+        },
+        {
+          "client_id": "973440371289-mvrlpv6f0022he4gq31dnmbvc0ljptb7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJkSZJsROyGZJuC7ozHwcK65NAKJ81mXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "973440371289-mvrlpv6f0022he4gq31dnmbvc0ljptb7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
